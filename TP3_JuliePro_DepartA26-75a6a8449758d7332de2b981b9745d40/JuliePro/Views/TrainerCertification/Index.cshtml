@@ -1,0 +1,101 @@
+@model IEnumerable<JuliePro.Models.TrainerCertification>
+
+@{
+	ViewData["Title"] = @Locals["Index"];
+}
+
+@section Scripts
+{
+	<style>
+		tr.var > td {
+			background-color: yellow;
+		}
+	</style>
+
+	<script>
+		function highlightByName() {
+			let texte = document.getElementById("searchName").value.trim().toLowerCase();
+			let tbody = document.getElementById("tbodyCertifications");
+			let lignes = tbody.getElementsByTagName("tr");
+
+			for (let i = 0; i < lignes.length; i++) {
+				let cellules = lignes[i].getElementsByTagName("td");
+				let nom = cellules[0].textContent.trim().toLowerCase();
+
+				if (texte !== "" && nom.includes(texte)) {
+					lignes[i].classList.add("var");
+				} else {
+					lignes[i].classList.remove("var");
+				}
+			}
+		}
+
+		function filterByDate() {
+			let dateChoisie = document.getElementById("searchDate").valueAsDate; // null si vide
+			let tbody = document.getElementById("tbodyCertifications");
+			let lignes = tbody.getElementsByTagName("tr");
+
+			for (let i = 0; i < lignes.length; i++) {
+				let cellules = lignes[i].getElementsByTagName("td");
+				let dateLigne = new Date(cellules[2].getAttribute("data-date"));
+
+				if (dateChoisie !== null && dateLigne < dateChoisie) {
+					lignes[i].classList.add("d-none");
+				} else {
+					lignes[i].classList.remove("d-none");
+				}
+			}
+		}
+	</script>
+}
+
+<h1>@Locals["Index"]</h1>
+
+<p>
+	<a asp-action="Create">@Locals["Create New"]</a>
+</p>
+
+<h4>@Locals["HighlightByName"]</h4>
+<input type="text" id="searchName" oninput="highlightByName()" />
+
+<h4>@Locals["FilterByDate"]</h4>
+<input type="date" value="2017-01-01" id="searchDate" />
+<button onclick="filterByDate()" class="btn btn-primary">@Locals["Filter"]</button>
+
+<table class="table">
+	<thead>
+		<tr>
+			<th>
+				@Html.DisplayNameFor(model => model.Trainer)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.Certification)
+			</th>
+			<th>
+				@Html.DisplayNameFor(model => model.DateCertification)
+			</th>
+			<th></th>
+		</tr>
+	</thead>
+	<tbody id="tbodyCertifications">
+		@foreach (var item in Model)
+		{
+			<tr>
+				<td class="trainer-name">
+					<a asp-action="Filter" asp-controller="Trainer" asp-route-SearchNameText="@item.Trainer.FullName">
+						@Html.DisplayFor(modelItem => item.Trainer.FullName)
+					</a>
+				</td>
+				<td>
+					<a asp-action="Details" asp-controller="Certification" asp-route-id="@item.Certification_Id">@Html.DisplayFor(modelItem => item.Certification.FullTitle)</a>
+				</td>
+				<td class="date-certification" >@item.DateCertification.ToShortDateString()</td>
+				<td>
+					<a asp-action="Edit" asp-route-id="@item.Id">@Locals["Edit"]</a> |
+					<a asp-action="Details" asp-route-id="@item.Id">@Locals["Details"]</a> |
+					<a asp-action="Delete" asp-route-id="@item.Id">@Locals["Delete"]</a>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>
