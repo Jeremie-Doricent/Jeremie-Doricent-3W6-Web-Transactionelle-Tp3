@@ -8,41 +8,38 @@
 {
 	<style>
 		tr.var > td {
-			background-color: yellow;
+			background-color: yellow !important;
 		}
 	</style>
 
+	
 	<script>
 		function highlightByName() {
 			let texte = document.getElementById("searchName").value.trim().toLowerCase();
-			let tbody = document.getElementById("tbodyCertifications");
-			let lignes = tbody.getElementsByTagName("tr");
+			let lignes = document.getElementById("tbodyCertifications").getElementsByTagName("tr");
 
-			for (let i = 0; i < lignes.length; i++) {
-				let cellules = lignes[i].getElementsByTagName("td");
-				let nom = cellules[0].textContent.trim().toLowerCase();
+			for (let ligne of lignes) {
+				let nom = ligne.getElementsByClassName("trainer-name")[0].textContent.trim().toLowerCase();
 
 				if (texte !== "" && nom.includes(texte)) {
-					lignes[i].classList.add("var");
+					ligne.classList.add("var");
 				} else {
-					lignes[i].classList.remove("var");
+					ligne.classList.remove("var");
 				}
 			}
 		}
 
 		function filterByDate() {
 			let dateChoisie = document.getElementById("searchDate").valueAsDate; // null si vide
-			let tbody = document.getElementById("tbodyCertifications");
-			let lignes = tbody.getElementsByTagName("tr");
+			let lignes = document.getElementById("tbodyCertifications").getElementsByTagName("tr");
 
-			for (let i = 0; i < lignes.length; i++) {
-				let cellules = lignes[i].getElementsByTagName("td");
-				let dateLigne = new Date(cellules[2].getAttribute("data-date"));
+			for (let ligne of lignes) {
+				let dateLigne = new Date(ligne.getElementsByClassName("date-certification")[0].getAttribute("data-date"));
 
 				if (dateChoisie !== null && dateLigne < dateChoisie) {
-					lignes[i].classList.add("d-none");
+					ligne.classList.add("d-none");
 				} else {
-					lignes[i].classList.remove("d-none");
+					ligne.classList.remove("d-none");
 				}
 			}
 		}
@@ -65,15 +62,9 @@
 <table class="table">
 	<thead>
 		<tr>
-			<th>
-				@Html.DisplayNameFor(model => model.Trainer)
-			</th>
-			<th>
-				@Html.DisplayNameFor(model => model.Certification)
-			</th>
-			<th>
-				@Html.DisplayNameFor(model => model.DateCertification)
-			</th>
+			<th>@Html.DisplayNameFor(model => model.Trainer)</th>
+			<th>@Html.DisplayNameFor(model => model.Certification)</th>
+			<th>@Html.DisplayNameFor(model => model.DateCertification)</th>
 			<th></th>
 		</tr>
 	</thead>
@@ -89,8 +80,7 @@
 				<td>
 					<a asp-action="Details" asp-controller="Certification" asp-route-id="@item.Certification_Id">@Html.DisplayFor(modelItem => item.Certification.FullTitle)</a>
 				</td>
-				<td class="date-certification" >@item.DateCertification.ToShortDateString()</td>
-				<td>
+<td class="date-certification" data-date="@item.DateCertification.ToString("yyyy-MM-dd")">@item.DateCertification.ToShortDateString()</td>				<td>
 					<a asp-action="Edit" asp-route-id="@item.Id">@Locals["Edit"]</a> |
 					<a asp-action="Details" asp-route-id="@item.Id">@Locals["Details"]</a> |
 					<a asp-action="Delete" asp-route-id="@item.Id">@Locals["Delete"]</a>

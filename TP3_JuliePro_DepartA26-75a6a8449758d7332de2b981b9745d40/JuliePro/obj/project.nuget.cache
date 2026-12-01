@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "QYUzA1RvwiU=",
+  "dgSpecHash": "OsBGU/TJlV8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\6325048\\Downloads\\TP3-Transactionel\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
+  "projectFilePath": "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\6325048\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\6325048\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

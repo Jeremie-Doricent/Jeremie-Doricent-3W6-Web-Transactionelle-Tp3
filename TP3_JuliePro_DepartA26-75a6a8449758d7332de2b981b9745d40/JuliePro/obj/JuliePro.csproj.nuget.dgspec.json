@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\6325048\\Downloads\\TP3-Transactionel\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj": {}
+    "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj": {}
   },
   "projects": {
-    "C:\\Users\\6325048\\Downloads\\TP3-Transactionel\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj": {
+    "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\6325048\\Downloads\\TP3-Transactionel\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
+        "projectUniqueName": "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
         "projectName": "JuliePro",
-        "projectPath": "C:\\Users\\6325048\\Downloads\\TP3-Transactionel\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
+        "projectPath": "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
         "packagesPath": "C:\\Users\\6325048\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\6325048\\Downloads\\TP3-Transactionel\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\obj\\",
+        "outputPath": "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
