@@ -45,11 +45,33 @@ namespace JuliePro.Services
             // TODO: Ajouter les 5 filtres (nom, certification, certification center, genre, discipline) ici
             // Attention, les valeurs des filtres peuvent avoir la valeur nulle
             result.Items = await _dbContext.Trainers.ToPaginatedAsync(pageIndex, pageSize);
+            var vadas = _dbContext.Trainers.Include(t => t.Discipline).AsQueryable();
 
-            // TODO: Ajouter les listes d'éléments correspondantes dans les SelectLists 
-            result.Disciplines = new SelectList(new List<Discipline>(), "Id", "Name");
-            result.Certifications = new SelectList(new List<Certification>(), "Id", "FullTitle");
-            result.CertificationCenters = new SelectList(new List<string>()); // Pour celle-ci lisez bien l'énoncé
+            if (filter.SearchNameText != null)
+                vadas = vadas.Where(t => t.FirstName.Contains(filter.SearchNameText)
+                                      || t.LastName.Contains(filter.SearchNameText));
+
+            if (filter.SelectedGender != null)
+                vadas = vadas.Where(t => t.Genre == filter.SelectedGender);
+
+            if (filter.SelectedDisciplineId != null)
+                vadas = vadas.Where(t => t.Discipline_Id == filter.SelectedDisciplineId);
+
+            if (filter.SelectedCertificationId != null)
+                vadas = vadas.Where(t => t.TrainerCertifications
+                                          .Any(tc => tc.Certification_Id == filter.SelectedCertificationId));
+
+            if (filter.SelectedCertificationCenter != null)
+                vadas = vadas.Where(t => t.TrainerCertifications
+                                          .Any(tc => tc.Certification.CertificationCenter == filter.SelectedCertificationCenter));
+
+            result.Items = await vadas.ToPaginatedAsync(pageIndex, pageSize);
+
+            // Les SelectLists
+            result.Disciplines = new SelectList(await _dbContext.Disciplines.ToListAsync(), "Id", "Name");
+            result.Certifications = new SelectList(await _dbContext.Certifications.ToListAsync(), "Id", "FullTitle");
+            result.CertificationCenters = new SelectList(
+                await _dbContext.Certifications.Select(c => c.CertificationCenter).Distinct().ToListAsync());
 
             // Les tailles de page n'ont pas besoin d'être modifiées
             result.AvailablePageSizes = new SelectList(new List<int>() { 9, 12, 18, 21 });

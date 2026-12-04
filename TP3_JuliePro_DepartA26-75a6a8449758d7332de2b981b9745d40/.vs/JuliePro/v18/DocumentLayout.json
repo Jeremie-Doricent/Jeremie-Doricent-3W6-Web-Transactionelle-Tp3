@@ -1,20 +1,32 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\",
+  "WorkspaceRootPath": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|c:\\users\\6325048\\desktop\\jeremie-doricent-3w6-web-transactionelle-tp3\\tp3_juliepro_departa26-75a6a8449758d7332de2b981b9745d40\\juliepro\\views\\trainercertification\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|c:\\users\\jeremie\\downloads\\jeremie-doricent-3w6-web-transactionelle-tp3\\tp3_juliepro_departa26-75a6a8449758d7332de2b981b9745d40\\juliepro\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|solutionrelative:juliepro\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|c:\\users\\jeremie\\downloads\\jeremie-doricent-3w6-web-transactionelle-tp3\\tp3_juliepro_departa26-75a6a8449758d7332de2b981b9745d40\\juliepro\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|solutionrelative:juliepro\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|c:\\users\\jeremie\\downloads\\jeremie-doricent-3w6-web-transactionelle-tp3\\tp3_juliepro_departa26-75a6a8449758d7332de2b981b9745d40\\juliepro\\controllers\\trainercertificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|solutionrelative:juliepro\\controllers\\trainercertificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|c:\\users\\jeremie\\downloads\\jeremie-doricent-3w6-web-transactionelle-tp3\\tp3_juliepro_departa26-75a6a8449758d7332de2b981b9745d40\\juliepro\\views\\trainercertification\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|solutionrelative:juliepro\\views\\trainercertification\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|c:\\users\\6325048\\desktop\\jeremie-doricent-3w6-web-transactionelle-tp3\\tp3_juliepro_departa26-75a6a8449758d7332de2b981b9745d40\\juliepro\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "AbsoluteMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|c:\\users\\jeremie\\downloads\\jeremie-doricent-3w6-web-transactionelle-tp3\\tp3_juliepro_departa26-75a6a8449758d7332de2b981b9745d40\\juliepro\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|solutionrelative:juliepro\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
-      "VerticalTabListWidth": 256,
+      "VerticalTabListWidth": 100,
       "DocumentGroups": [
         {
           "DockedWidth": 200,
@@ -23,10 +35,49 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "TrainerService.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Services\\TrainerService.cs",
+              "RelativeDocumentMoniker": "JuliePro\\Services\\TrainerService.cs",
+              "ToolTip": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Services\\TrainerService.cs",
+              "RelativeToolTip": "JuliePro\\Services\\TrainerService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAADwvy8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T03:40:45.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainerController.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Controllers\\TrainerController.cs",
+              "RelativeDocumentMoniker": "JuliePro\\Controllers\\TrainerController.cs",
+              "ToolTip": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Controllers\\TrainerController.cs",
+              "RelativeToolTip": "JuliePro\\Controllers\\TrainerController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwB0AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T03:20:48.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainerCertificationController.cs",
+              "DocumentMoniker": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Controllers\\TrainerCertificationController.cs",
+              "RelativeDocumentMoniker": "JuliePro\\Controllers\\TrainerCertificationController.cs",
+              "ToolTip": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Controllers\\TrainerCertificationController.cs",
+              "RelativeToolTip": "JuliePro\\Controllers\\TrainerCertificationController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T03:20:41.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\wwwroot\\css\\site.css",
+              "DocumentMoniker": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "JuliePro\\wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\wwwroot\\css\\site.css",
               "RelativeToolTip": "JuliePro\\wwwroot\\css\\site.css",
               "ViewState": "AgIAAAkBAAAAAAAAAAAYwBIBAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
@@ -34,13 +85,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Views\\TrainerCertification\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Views\\TrainerCertification\\Index.cshtml",
               "RelativeDocumentMoniker": "JuliePro\\Views\\TrainerCertification\\Index.cshtml",
-              "ToolTip": "C:\\Users\\6325048\\Desktop\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Views\\TrainerCertification\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Views\\TrainerCertification\\Index.cshtml",
               "RelativeToolTip": "JuliePro\\Views\\TrainerCertification\\Index.cshtml",
-              "ViewState": "AgIAABYAAAAAAAAAAAAmwCIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-11-27T13:35:06.117Z",
               "EditorCaption": ""

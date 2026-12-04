@@ -37,8 +37,9 @@ namespace JuliePro.Controllers
             //TODO implantez cette méthode
             // (vous pouvez retourner la vue Index avec la liste filtrée des Trainers)
             // (pour obtenir la liste filtrée vous allez devoir utiliser l'argument filter et la méthode GetAllAsync du TrainerService)
-
-            return RedirectToAction(nameof(Index));
+            var model = await _service.GetAllAsync(filter);
+            return View("Index", model);
+        
         }
 
 
