@@ -3,6 +3,35 @@
 @{
 	ViewData["Title"] = @Locals["Index"];
 }
+@section Scripts {
+	<script>
+		$(document).ready(function () {
+			// 1. Affichage des détails au survol d'une carte
+			$(".card").hover(
+				function () {
+					$(this).find("aside").addClass("show");
+				},
+				function () {
+					$(this).find("aside").removeClass("show");
+				}
+			);
+
+			// 2. Gestion du clic sur la pagination
+			$(".page-link").click(function () {
+				// Récupère la valeur de data-page-id de l'élément cliqué
+				let pageId = $(this).data("page-id");
+
+				// Met à jour la valeur de l'input SelectedPageIndex dans le formulaire
+				$("#SelectedPageIndex").val(pageId);
+
+				// Soumet le formulaire de recherche/filtrage
+				$("#filterForm").submit();
+			});
+		});
+	</script>
+}
+
+}
 
 
 <div class="wrapper">

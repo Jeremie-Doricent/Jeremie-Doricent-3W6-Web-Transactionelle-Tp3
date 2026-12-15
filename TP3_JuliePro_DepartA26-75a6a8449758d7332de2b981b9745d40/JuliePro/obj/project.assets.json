@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 3,
   "targets": {
     "net8.0": {
       "Azure.Core/1.38.0": {
@@ -7557,23 +7557,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Jeremie\\.nuget\\packages\\": {},
+    "C:\\Users\\Admin\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
+      "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
       "projectName": "JuliePro",
-      "projectPath": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
-      "packagesPath": "C:\\Users\\Jeremie\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Jeremie\\Downloads\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\obj\\",
+      "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\JuliePro.csproj",
+      "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Jeremie\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -7582,12 +7582,10 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {}
         }
@@ -7602,11 +7600,10 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.300"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net8.0": {
-        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "Bogus": {
@@ -7669,7 +7666,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
