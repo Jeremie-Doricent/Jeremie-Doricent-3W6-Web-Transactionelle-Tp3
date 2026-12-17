@@ -31,20 +31,13 @@ namespace JuliePro.Services
 
         public async Task<TrainerSearchViewModel> GetAllAsync(TrainerSearchViewModelFilter filter)
         {
-            filter.VerifyProperties();//mets à null les éléments qui sont vides. 
+            filter.VerifyProperties(); 
 
             var result = new TrainerSearchViewModel(filter);
 
-            // Pour l'instant, on affiche tout sur la même page, car la pagination n'est pas encore fonctionnelle
-            int pageIndex = 0;
-            int pageSize = 10000;
-            // TODO: Remplacer les deux lignes précédentes par ce code une fois que vous commencez à implémenter la pagination
-            //int pageIndex = filter.SelectedPageIndex;
-            //int pageSize = filter.SelectedPageSize;
+            int pageIndex = filter.SelectedPageIndex;
+            int pageSize = filter.SelectedPageSize;
 
-            // TODO: Ajouter les 5 filtres (nom, certification, certification center, genre, discipline) ici
-            // Attention, les valeurs des filtres peuvent avoir la valeur nulle
-            result.Items = await _dbContext.Trainers.ToPaginatedAsync(pageIndex, pageSize);
             var vadas = _dbContext.Trainers.Include(t => t.Discipline).AsQueryable();
 
             if (filter.SearchNameText != null)
