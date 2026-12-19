@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|c:\\users\\admin\\onedrive\\desktop\\jeje\\jeremie-doricent-3w6-web-transactionelle-tp3\\tp3_juliepro_departa26-75a6a8449758d7332de2b981b9745d40\\juliepro\\controllers\\recordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|solutionrelative:juliepro\\controllers\\recordcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|c:\\users\\admin\\onedrive\\desktop\\jeje\\jeremie-doricent-3w6-web-transactionelle-tp3\\tp3_juliepro_departa26-75a6a8449758d7332de2b981b9745d40\\juliepro\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{24074667-470A-4893-A79A-1E78784EA26F}|JuliePro\\JuliePro.csproj|solutionrelative:juliepro\\services\\trainerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -22,8 +26,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RecordController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Controllers\\RecordController.cs",
+              "RelativeDocumentMoniker": "JuliePro\\Controllers\\RecordController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Controllers\\RecordController.cs",
+              "RelativeToolTip": "JuliePro\\Controllers\\RecordController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:56:00.625Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
@@ -34,20 +51,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "TrainerService.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Services\\TrainerService.cs",
               "RelativeDocumentMoniker": "JuliePro\\Services\\TrainerService.cs",
-              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Services\\TrainerService.cs*",
-              "RelativeToolTip": "JuliePro\\Services\\TrainerService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAmAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Services\\TrainerService.cs",
+              "RelativeToolTip": "JuliePro\\Services\\TrainerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T22:16:01.523Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "TrainerController.cs",
               "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Controllers\\TrainerController.cs",
               "RelativeDocumentMoniker": "JuliePro\\Controllers\\TrainerController.cs",
@@ -55,12 +72,11 @@
               "RelativeToolTip": "JuliePro\\Controllers\\TrainerController.cs",
               "ViewState": "AgIAAJcAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T22:14:39.825Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-17T22:14:39.825Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\Desktop\\jeje\\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\\JuliePro\\Views\\Trainer\\Index.cshtml",
               "RelativeDocumentMoniker": "JuliePro\\Views\\Trainer\\Index.cshtml",
@@ -68,8 +84,7 @@
               "RelativeToolTip": "JuliePro\\Views\\Trainer\\Index.cshtml",
               "ViewState": "AgIAAIgAAAAAAAAAAAAcwM8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-15T21:24:06.419Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-15T21:24:06.419Z"
             }
           ]
         }
