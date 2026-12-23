@@ -136,6 +136,7 @@
 
   <ItemGroup>
     <Folder Include="Migrations\" />
+    <Folder Include="Resources\" />
     <Folder Include="wwwroot\images\upload\" />
   </ItemGroup>
 

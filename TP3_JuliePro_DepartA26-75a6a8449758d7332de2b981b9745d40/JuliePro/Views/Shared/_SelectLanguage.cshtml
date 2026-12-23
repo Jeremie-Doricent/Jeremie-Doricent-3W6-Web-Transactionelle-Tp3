@@ -1,0 +1,20 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@using Microsoft.AspNetCore.Localization
+@using Microsoft.AspNetCore.Http.Features
+
+@{
+    var cultureActuelle = Context.Features.Get<IRequestCultureFeature>()!
+        .RequestCulture.UICulture.TwoLetterISOLanguageName;
+    var returnUrl = "~" + Context.Request.Path + Context.Request.QueryString;
+}
+
+<form asp-controller="Home" asp-action="SetLanguage" asp-route-returnUrl="@returnUrl" method="post" class="d-inline">
+    <select name="culture" class="form-select form-select-sm d-inline w-auto" onchange="this.form.submit()">
+        <option value="en-US" selected="@(cultureActuelle == "en")">English</option>
+        <option value="fr-CA" selected="@(cultureActuelle == "fr")">Français</option>
+    </select>
+</form>
