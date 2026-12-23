@@ -1,59 +1,102 @@
-﻿@model IEnumerable<JuliePro.Models.Record>
+﻿@model IEnumerable<Record>
 
 @{
-    ViewData["Title"] = "Index";
+    ViewData["Title"] = Locals["Index"];
 }
 
-<h1>Index</h1>
+@section Scripts {
+   
+
+    <script>
+        $(document).ready(function () {
+            // Colonnes avec recherche par sélection : Discipline (1) et Trainer (4)
+            const colonnesSelect = [1, 4];
+
+            // 1 et 2. DataTable avec scrolling vertical à la place de la pagination
+            const table = $("#tableRecords").DataTable({
+                scrollY: "400px",
+                paging: false,
+                // La colonne des liens (5) n'est ni triable ni cherchable
+                columnDefs: [{ targets: 5, orderable: false, searchable: false }]
+            });
+
+            // 4. Un <select> dans le footer des colonnes Discipline et Trainer
+            colonnesSelect.forEach(function (index) {
+                const select = $("<select></select>").appendTo($(table.column(index).footer()));
+
+                select.on("change", function () {
+                    const valeur = $(this).val();
+                    // Recherche exacte sur la valeur choisie (vide = aucun filtre)
+                    table.column(index)
+                        .search(valeur ? "^" + $.fn.dataTable.util.escapeRegex(valeur) + "$" : "", true, false)
+                        .draw();
+                });
+            });
+
+            // 5. (défi) Les listes ne contiennent que les valeurs encore filtrées
+            function remplirSelects() {
+                colonnesSelect.forEach(function (index) {
+                    const select = $(table.column(index).footer()).find("select");
+                    const choix = select.val();
+
+                    select.empty().append('<option value=""></option>');
+                    table.column(index, { search: "applied" }).data().unique().sort().each(function (valeur) {
+                        select.append($("<option></option>").val(valeur).text(valeur));
+                    });
+
+                    select.val(choix);
+                });
+            }
+
+            table.on("draw", remplirSelects);
+            remplirSelects();
+        });
+    </script>
+}
+
+<h1>@Locals["Index"]</h1>
 
 <p>
-    <a asp-action="Create">Create New</a>
+    <a asp-action="Create">@Locals["Create New"]</a>
 </p>
-<table class="table">
+
+<table id="tableRecords" class="table">
     <thead>
         <tr>
-            <th>
-                @Html.DisplayNameFor(model => model.Date)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Discipline)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Amount)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Unit)
-            </th>
-            <th>
-                @Html.DisplayNameFor(model => model.Trainer)
-            </th>
+            <th>@Html.DisplayNameFor(model => model.Date)</th>
+            <th>@Html.DisplayNameFor(model => model.Discipline)</th>
+            <th>@Html.DisplayNameFor(model => model.Amount)</th>
+            <th>@Html.DisplayNameFor(model => model.Unit)</th>
+            <th>@Html.DisplayNameFor(model => model.Trainer)</th>
             <th></th>
         </tr>
     </thead>
     <tbody>
-@foreach (var item in Model) {
-        <tr>
-            <td>
-                @Html.DisplayFor(modelItem => item.Date)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Discipline.Id)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Amount)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Unit)
-            </td>
-            <td>
-                @Html.DisplayFor(modelItem => item.Trainer.Email)
-            </td>
-            <td>
-                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
-                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
-                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
-            </td>
-        </tr>
-}
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td data-order="@item.Date.ToString("yyyy-MM-ddTHH:mm:ss")">@Html.DisplayFor(modelItem => item.Date)</td>
+                <td>@item.Discipline?.Name</td>
+                <td data-order="@item.Amount.ToString(System.Globalization.CultureInfo.InvariantCulture)">@Html.DisplayFor(modelItem => item.Amount)</td>
+                <td>@Html.DisplayFor(modelItem => item.Unit)</td>
+                <td>@item.Trainer?.FullName</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">@Locals["Edit"]</a> |
+                    <a asp-action="Details" asp-route-id="@item.Id">@Locals["Details"]</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">@Locals["Delete"]</a>
+                </td>
+            </tr>
+        }
     </tbody>
+    @* 3. Footer : une rangée, 6 colonnes, sans texte *@
+    <tfoot>
+        <tr>
+            <th></th>
+            <th></th>
+            <th></th>
+            <th></th>
+            <th></th>
+            <th></th>
+        </tr>
+    </tfoot>
 </table>

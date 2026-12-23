@@ -9,10 +9,12 @@ namespace JuliePro.Controllers
     public class RecordController : Controller
     {
         private readonly RecordService _service;
+        private readonly IServiceBaseAsync<Trainer> _trainerService;
 
-        public RecordController(RecordService service)
+        public RecordController(RecordService service, IServiceBaseAsync<Trainer> trainerService)
         {
             _service = service;
+            _trainerService = trainerService;
         }
 
         // GET: Record
@@ -37,7 +39,20 @@ namespace JuliePro.Controllers
 
             return View(x);
         }
+        // GET: Record/TrainerIndex?trainerId=5
+        public async Task<IActionResult> TrainerIndex(int trainerId)
+        {
+            var trainer = await _trainerService.GetByIdAsync(trainerId);
+            if (trainer == null)
+            {
+                return NotFound();
+            }
 
+            // Nom complet affiché dans le titre de la vue
+            ViewData["TrainerName"] = trainer.FullName;
+
+            return View(await _service.GetAllByTrainerAsync(trainerId));
+        }
         // GET: Record/Create
         public async Task<IActionResult> Create()
         {

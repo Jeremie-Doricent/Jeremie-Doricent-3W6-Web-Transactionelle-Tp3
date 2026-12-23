@@ -1793,7 +1793,6 @@ C:\Users\Admin\OneDrive\Desktop\jeje\Jeremie-Doricent-3W6-Web-Transactionelle-Tp
 C:\Users\Admin\OneDrive\Desktop\jeje\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\JuliePro\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\Admin\OneDrive\Desktop\jeje\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\JuliePro\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\Admin\OneDrive\Desktop\jeje\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\JuliePro\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\Admin\OneDrive\Desktop\jeje\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\JuliePro\obj\Debug\net8.0\swae.build.ex.cache
 C:\Users\Admin\OneDrive\Desktop\jeje\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\JuliePro\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\Admin\OneDrive\Desktop\jeje\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\JuliePro\obj\Debug\net8.0\JuliePro.csproj.Up2Date
 C:\Users\Admin\OneDrive\Desktop\jeje\Jeremie-Doricent-3W6-Web-Transactionelle-Tp3\TP3_JuliePro_DepartA26-75a6a8449758d7332de2b981b9745d40\JuliePro\obj\Debug\net8.0\JuliePro.dll

@@ -12,7 +12,6 @@ namespace JuliePro.Services
         {
         }
 
-        // Construit le ViewModel avec les deux SelectList (Create et Edit)
         public async Task<RecordViewModel> GetViewModelAsync(Record? record = null)
         {
             var viewModel = new RecordViewModel();
@@ -28,6 +27,15 @@ namespace JuliePro.Services
             viewModel.Trainers = new SelectList(trainers, "Id", "FullName", viewModel.Record.Trainer_Id);
 
             return viewModel;
+        }
+        // Records d'un trainer, du plus récent au plus ancien
+        public async Task<List<Record>> GetAllByTrainerAsync(int trainerId)
+        {
+            return await _dbContext.Records
+                .Include(x => x.Discipline)
+                .Where(x => x.Trainer_Id == trainerId)
+                .OrderByDescending(x => x.Date)
+                .ToListAsync();
         }
     }
 }
